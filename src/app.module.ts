@@ -5,6 +5,7 @@ import { AgentModule } from './agent/agent.module';
 import { AssistantModule } from './assistant/assistant.module';
 import { StellarModule } from './stellar/stellar.module';
 import { LlmModule } from './llm/llm.module';
+import { MarketCreatorModule } from './market-creator/market-creator.module';
 
 @Module({
   imports: [
@@ -15,6 +16,7 @@ import { LlmModule } from './llm/llm.module';
     AssistantModule,
     StellarModule,
     CoachModule,
+    MarketCreatorModule,
   ],
 })
 export class AppModule { }
